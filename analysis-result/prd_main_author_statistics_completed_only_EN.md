@@ -4,19 +4,19 @@
 
 ## Statistics Table
 
-| Main Author | Number of Completed PRDs |
-|-------------|--------------------------|
-| **Vivian (phung.vu.kieu.khanh)** | 10 |
-| **Shinno** | 3 |
-| **Yuhei Tomita (Rich)** | 3 |
-| **Maylee (Le Thien Van)** | 3 |
-| **tae** | 2 |
-| **aokikentaro** | 1 |
-| **Mikity (sato.miki)** | 1 |
-| **Yuhei Tomita (Rich), Maylee (Le Thien Van)** | 1 |
-| **Maylee (Le Thien Van), sesha niranjan** | 1 |
-| **sesha niranjan, Shinno** | 1 |
-| **Aldo** | 1 |
+| Main Author | Number of Completed PRDs | Oldest PRD Created Time | Duration (months) | Avg Completed PRD/Month |
+|-------------|--------------------------|------------------------|------------------|------------------------|
+| **Vivian (phung.vu.kieu.khanh)** | 10 | December 19, 2024 10:03 PM | 8 | 1.25 |
+| **Shinno** | 3 | May 7, 2025 12:23 PM | 3 | 1.0 |
+| **Yuhei Tomita (Rich)** | 3 | December 12, 2024 2:27 PM | 8 | 0.38 |
+| **Maylee (Le Thien Van)** | 3 | April 18, 2025 10:43 AM | 4 | 0.75 |
+| **tae** | 2 | April 17, 2025 1:41 PM | 4 | 0.5 |
+| **aokikentaro** | 1 | April 21, 2025 4:19 PM | 4 | 0.25 |
+| **Mikity (sato.miki)** | 1 | November 25, 2024 8:00 AM | 8 | 0.12 |
+| **Yuhei Tomita (Rich), Maylee (Le Thien Van)** | 1 | November 25, 2024 7:25 AM | 8 | 0.12 |
+| **Maylee (Le Thien Van), sesha niranjan** | 1 | November 25, 2024 7:25 AM | 8 | 0.12 |
+| **sesha niranjan, Shinno** | 1 | March 27, 2025 2:26 PM | 4 | 0.25 |
+| **Aldo** | 1 | June 18, 2025 11:38 AM | 2 | 0.5 |
 
 ## Summary
 
